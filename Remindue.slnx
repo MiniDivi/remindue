@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Remindue.Api/Remindue.Api.csproj" />
+    <Project Path="src/Remindue.Core/Remindue.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Remindue.Tests/Remindue.Tests.csproj" />
+  </Folder>
+</Solution>
